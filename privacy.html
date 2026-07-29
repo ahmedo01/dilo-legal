@@ -41,11 +41,11 @@
         <a href="./privacy-en.html">English</a>
       </header>
       <h1>Gizlilik Politikası</h1>
-      <p class="meta">Son güncelleme: 27 Temmuz 2026</p>
+      <p class="meta">Son güncelleme: 29 Temmuz 2026</p>
       <p class="intro">Dilo, İspanyolca öğrenmen için gereken en az veriyi toplar. Bu metin hangi verinin nerede durduğunu ve ne zaman cihazından çıktığını anlatır.</p>
       <section>
         <h2>Hesap bilgileri</h2>
-        <p>Hesap açarsan e-posta adresin ve (girdiysen) görünen adın saklanır. Şifren bize hiçbir zaman açık metin olarak ulaşmaz; kimlik doğrulama Supabase tarafından yapılır. Google ya da Apple ile giriş yaparsan bu sağlayıcılardan yalnız e-posta adresin ve temel profil bilgin alınır.</p>
+        <p>Hesap açarsan e-posta adresin ve (girdiysen) görünen adın saklanır. Şifren bize hiçbir zaman açık metin olarak ulaşmaz; kimlik doğrulama Supabase tarafından yapılır. Apple ile giriş yaparsan bu sağlayıcıdan yalnız e-posta adresin ve temel profil bilgin alınır; &quot;E-postamı Gizle&quot; seçeneğini kullanırsan gerçek adresini hiç görmeyiz.</p>
       </section>
       <section>
         <h2>Öğrenme verisi</h2>
@@ -57,7 +57,15 @@
       </section>
       <section>
         <h2>AI tutor</h2>
-        <p>Tutora yazdığın mesajlar, yanıt üretilebilmesi için sunucumuz üzerinden Anthropic'in Claude modeline iletilir. Mesajların model eğitimi için kullanılmaz. Günlük mesaj sayısını sınırlamak için cihazına özel rastgele bir kimlik üretilir; bu kimlik adınla ya da e-postanla ilişkilendirilmez.</p>
+        <p>Tutorla yazışman iki yoldan biriyle işlenir.
+
+Cihazın **Apple Intelligence** destekliyorsa yanıtlar telefonunun içindeki modelle üretilir; mesajların cihazından **hiç çıkmaz**.
+
+Desteklemiyorsa (Android cihazlar ve eski iPhone'lar) mesajların, yanıt üretilebilmesi için sunucumuz üzerinden **Groq** altyapısına iletilir ve orada açık kaynaklı bir dil modeliyle işlenir. Gönderilen şey sohbet metnidir; adın, e-postan ve hesap kimliğin gönderilmez. Mesajların model eğitimi için kullanılmaz ve sunucumuz sohbet içeriğini kaydetmez.
+
+Günlük mesaj sınırı hesabına bağlı olarak sayılır; sayaç yalnız kaç mesaj gönderdiğini tutar, ne yazdığını değil.
+
+Sohbet geçmişin cihazında saklanır; hesabın varsa diğer öğrenme verin gibi hesabınla senkronlanır.</p>
       </section>
       <section>
         <h2>Analitik ve reklam</h2>
