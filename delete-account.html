@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dilo — Hesap Silme</title>
+    <meta name="description" content="Dilo hesabını ve ona bağlı tüm öğrenme verini nasıl silersin: uygulama içinden iki dokunuşla ya da e-posta ile." />
+    <style>
+      :root { color-scheme: light; }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 48px 24px 96px;
+        background: #fff6ec;
+        color: #2b2018;
+        font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      }
+      main { max-width: 680px; margin: 0 auto; }
+      header { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 32px; }
+      .brand { font-size: 18px; font-weight: 600; color: #ff5a36; }
+      a { color: inherit; text-decoration: underline; text-underline-offset: 4px; }
+      a:hover { color: #ff5a36; }
+      h1 { font-size: 30px; line-height: 1.2; margin: 0; }
+      h2 { font-size: 18px; margin: 32px 0 6px; }
+      .meta { color: rgba(43, 32, 24, 0.6); font-size: 14px; margin: 8px 0 0; }
+      .intro { margin-top: 24px; }
+      p { margin: 0; }
+      ol, ul { margin: 8px 0 0; padding-left: 22px; }
+      li { margin: 4px 0; }
+      table { border-collapse: collapse; width: 100%; margin-top: 10px; font-size: 15px; }
+      th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid rgba(43, 32, 24, 0.12); vertical-align: top; }
+      th { font-weight: 600; }
+      footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(43, 32, 24, 0.12); font-size: 14px; }
+      @media (prefers-color-scheme: dark) {
+        :root { color-scheme: dark; }
+        body { background: #201712; color: #f6ece2; }
+        .meta { color: rgba(246, 236, 226, 0.6); }
+        th, td { border-bottom-color: rgba(246, 236, 226, 0.15); }
+        footer { border-top-color: rgba(246, 236, 226, 0.15); }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <span class="brand">Dilo</span>
+        <a href="./delete-account-en.html">English</a>
+      </header>
+      <h1>Hesap Silme</h1>
+      <p class="meta">Son güncelleme: 11 Ağustos 2026</p>
+      <p class="intro">Bu sayfa <strong>Dilo</strong> uygulamasının hesap silme işlemini anlatır. Hesabını silmek geri alınamaz: buluttaki tüm öğrenme verin kalıcı olarak kaldırılır.</p>
+
+      <section>
+        <h2>Uygulamadan silmek</h2>
+        <p>En hızlı yol uygulamanın kendisidir; hesabına giriş yapmış olman yeterli.</p>
+        <ol>
+          <li>Dilo'yu aç ve hesabınla giriş yap.</li>
+          <li><strong>Ayarlar</strong> sekmesine git.</li>
+          <li><strong>Hesabı sil</strong> seçeneğine dokun.</li>
+          <li>Çıkan onay penceresinde silmeyi onayla.</li>
+        </ol>
+        <p style="margin-top:10px">Onaydan sonra hesabın ve ona bağlı veriler sunucudan kaldırılır, uygulama seni karşılama ekranına döndürür.</p>
+      </section>
+
+      <section>
+        <h2>E-posta ile silmek</h2>
+        <p>Uygulamaya erişemiyorsan (telefonunu değiştirdiysen, şifreni unuttuysan) silme talebini bize yazabilirsin: <a href="mailto:ahmetebilgili@gmail.com">ahmetebilgili@gmail.com</a></p>
+        <p style="margin-top:10px">Talebi <strong>hesabına kayıtlı e-posta adresinden</strong> gönder; kimliğini bu şekilde doğruluyoruz. Talepler en geç 30 gün içinde sonuçlandırılır, genellikle birkaç iş günü sürer.</p>
+      </section>
+
+      <section>
+        <h2>Silinen veriler</h2>
+        <p>Hesabını sildiğinde aşağıdakilerin tamamı sunucudan kaldırılır:</p>
+        <ul>
+          <li>Hesap bilgilerin: e-posta adresin ve (girdiysen) görünen adın</li>
+          <li>Öğrenme verin: tamamlanan dersler, tekrar kartların, XP'in, serin, oyun skorların</li>
+          <li>Yanlış cevap geçmişin ve ondan üretilen zayıflık haritası</li>
+          <li>AI tutor sohbet geçmişin ve günlük mesaj sayacın</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Saklanan veriler ve süreler</h2>
+        <table>
+          <tr>
+            <th>Veri</th>
+            <th>Ne oluyor</th>
+          </tr>
+          <tr>
+            <td>Hesap ve öğrenme verisi</td>
+            <td>Silme onaylandığında sunucudan kaldırılır</td>
+          </tr>
+          <tr>
+            <td>Sunucu yedekleri</td>
+            <td>Silinen kayıtlar yedeklerden en geç <strong>30 gün</strong> içinde düşer; bu süre içinde geri yüklenmez, yalnızca olağanüstü bir veri kaybında kullanılabilecek teknik kopyalardır</td>
+          </tr>
+          <tr>
+            <td>Cihazındaki veri</td>
+            <td>Uygulamayı kaldırdığında ya da <em>Ayarlar &gt; Tüm verileri sıfırla</em> dediğinde silinir</td>
+          </tr>
+        </table>
+        <p style="margin-top:12px">Hesap silindikten sonra ticari amaçla saklanan hiçbir veri kalmaz. Dilo üçüncü taraf analitik ya da reklam SDK'sı içermez; verin kimseye satılmaz.</p>
+      </section>
+
+      <section>
+        <h2>Silmeden önce</h2>
+        <p>İlerlemen yalnızca hesabına bağlıdır ve silindikten sonra geri getirilemez. Yeni bir hesapla baştan başlarsın.</p>
+      </section>
+
+      <footer>
+        <a href="./privacy.html">Gizlilik Politikası</a> ·
+        <a href="./terms.html">Kullanım Şartları</a>
+      </footer>
+    </main>
+  </body>
+</html>
